@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibeTunes</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>VibeTunes</h1>
+      <input type="text" id="search-bar" placeholder="Search music..." />
+    </header>
+
+    <main id="player-section">
+      <img id="cover" src="" alt="Cover" />
+      <h2 id="title">Title</h2>
+      <h3 id="artist">Artist</h3>
+      <audio id="audio" hidden></audio>
+      <div class="controls">
+        <button id="btn-play"><i class="fas fa-play"></i></button>
+        <button id="btn-pause"><i class="fas fa-pause"></i></button>
+        <button id="btn-next"><i class="fas fa-forward"></i></button>
+      </div>
+      <input type="range" id="progress" value="0" />
+    </main>
+
+    <div id="search-results" style="margin-top: 2rem;"></div>
+
+    <section class="favorites">
+      <h2>❤️ Favorites</h2>
+      <div id="favorites-list" class="list"></div>
+    </section>
+
+    <section class="recent">
+      <h2>🕘 Recently Played</h2>
+      <div id="recent-list" class="list"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

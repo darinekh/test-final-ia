@@ -1,0 +1,191 @@
+   :root {
+      --primary: #6e45e2;
+      --secondary: #88d3ce;
+      --accent: #ff7e5f;
+      --dark: #1a1a2e;
+      --darker: #0f0f1c;
+      --light: #f0f0f0;
+      --glass: rgba(255, 255, 255, 0.05);
+      --glow: 0 0 15px rgba(110, 69, 226, 0.7);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--darker), var(--dark));
+      color: var(--light);
+      min-height: 100vh;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    h1 {
+      font-size: 3rem;
+      background: linear-gradient(to right, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      color: transparent;
+      text-shadow: var(--glow);
+    }
+
+    #search-bar {
+      width: 100%;
+      max-width: 500px;
+      padding: 1rem 1.5rem;
+      border-radius: 50px;
+      border: none;
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      color: white;
+      font-size: 1rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    #search-results {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .result-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: var(--glass);
+      padding: 0.5rem 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .result-item:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .result-item img {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    #player-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      padding: 2rem;
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    #cover {
+      width: 250px;
+      height: 250px;
+      border-radius: 15px;
+      object-fit: cover;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    #title {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    #artist {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    .controls {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .controls button {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: none;
+      color: white;
+      font-size: 1.3rem;
+      background: var(--glass);
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.3s ease;
+    }
+
+    .controls button.active::after {
+      content: "";
+      position: absolute;
+      top: -5px;
+      left: -5px;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(0.95);
+        opacity: 0.7;
+      }
+      70% {
+        transform: scale(1.1);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(0.95);
+        opacity: 0;
+      }
+    }
+
+    #progress {
+      width: 100%;
+    }
+
+    .favorites, .recent {
+      padding: 1rem;
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+    }
+
+    .favorites h2, .recent h2 {
+      margin-bottom: 1rem;
+    }
+
+    .list {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+    }
+
+    .list img {
+      width: 100px;
+      height: 100px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
