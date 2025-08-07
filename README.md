@@ -1,4 +1,4 @@
-# VibeTunes 🎵
+# VibeTunes 🎵 : https://test-final-ia.vercel.app/
 
 VibeTunes est une application web musicale moderne qui utilise l'API Deezer pour rechercher et lire de la musique en ligne.
 
@@ -15,7 +15,7 @@ VibeTunes est une application web musicale moderne qui utilise l'API Deezer pour
 
 Cette application est déployée via GitHub Pages.
 
-🔗 [Voir l'application en ligne](https://<votre-utilisateur>.github.io/vibetunes/)
+🔗 [Voir l'application en ligne](https://test-final-ia.vercel.app/)
 
 ## 🛠️ Technologies utilisées
 
@@ -24,8 +24,4 @@ Cette application est déployée via GitHub Pages.
 - localStorage
 - GitHub Pages
 
-## 📁 Lancer le projet localement
 
-1. Clonez le repo :
-```bash
-git clone https://github.com/<votre-utilisateur>/vibetunes.git
